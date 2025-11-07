@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Leinad - Cocina Fusión Asiático-Mexicana</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    function toggleDark() {
+      document.documentElement.classList.toggle('dark');
+    }
+  </script>
+</head>
+<body class="bg-neutral-50 text-neutral-800 dark:bg-neutral-900 dark:text-neutral-200 transition">
+  <!-- ✅ Header -->
+  <header class="bg-red-700 dark:bg-red-800 text-white p-5 shadow-lg sticky top-0 z-50">
+    <div class="max-w-6xl mx-auto flex items-center justify-between">
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 bg-white rounded-full flex items-center justify-center text-red-700 font-bold text-xl">L</div>
+        <h1 class="text-3xl font-bold tracking-wide">Leinad</h1>
+      </div>
+      <nav>
+        <ul class="flex gap-6 text-lg">
+          <li><a href="#menu" class="hover:text-yellow-300 transition">Menú</a></li>
+          <li><a href="#nosotros" class="hover:text-yellow-300 transition">Nosotros</a></li>
+          <li><a href="#reservaciones" class="hover:text-yellow-300 transition">Reservaciones</a></li>
+          <li><a href="#contacto" class="hover:text-yellow-300 transition">Contacto</a></li>
+        </ul>
+      </nav>
+      <button onclick="toggleDark()" class="ml-4 bg-white text-red-700 px-3 py-1 rounded-lg shadow hover:bg-neutral-200 transition">🌙</button>
+    </div>
+  </header>
+
+  <!-- ✅ Hero -->
+  <section class="h-[70vh] bg-cover bg-center flex items-center justify-center text-white text-center px-4 animate-fadeIn opacity-0" style="background-image:url('https://images.unsplash.com/photo-1553621042-f6e147245754'); animation: fadeIn 2s forwards;">
+    <h1 class="text-4xl md:text-6xl font-bold drop-shadow-lg max-w-3xl">Donde Asia y México se encuentran en cada bocado</h1>
+  </section>
+
+  <!-- ✅ Sobre nosotros -->
+  <section id="nosotros" class="max-w-4xl mx-auto py-16 px-6 text-center">
+    <h2 class="text-4xl font-bold mb-6 text-red-700 dark:text-red-400">Sobre Leinad</h2>
+    <p class="text-lg leading-relaxed text-neutral-700 dark:text-neutral-300">
+      En <strong>Leinad</strong> creamos una experiencia gastronómica que combina la riqueza de los sabores mexicanos
+      con la precisión y elegancia de la cocina asiática. Cada plato refleja una historia, una mezcla de culturas y un
+      toque innovador que transforma lo tradicional en algo extraordinario.
+    </p>
+  </section>
+
+  <!-- ✅ Menú destacado -->
+  <section id="menu" class="bg-white dark:bg-neutral-800 py-16 shadow-inner">
+    <h2 class="text-4xl text-center font-bold text-red-700 dark:text-red-400 mb-10">Menú Destacado</h2>
+    <div class="max-w-6xl mx-auto grid gap-10 md:grid-cols-3 px-6">
+
+      <div class="bg-white dark:bg-neutral-700 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1604908177522-402fa3a5ce8d" class="h-56 w-full object-cover" />
+        <div class="p-5">
+          <h3 class="text-2xl font-semibold mb-2">Tacos Ramen</h3>
+          <p class="text-neutral-600 dark:text-neutral-300">Una combinación atrevida de fideos japoneses con la tradición mexicana.</p>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-neutral-700 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c" class="h-56 w-full object-cover" />
+        <div class="p-5">
+          <h3 class="text-2xl font-semibold mb-2">Sushi de Cochinita</h3>
+          <p class="text-neutral-600 dark:text-neutral-300">Rollos clásicos japoneses con el toque único de la cochinita pibil.</p>
+        </div>
+      </div>
+
+      <div class="bg-white dark:bg-neutral-700 rounded-2xl shadow-lg overflow-hidden hover:scale-105 transition-transform">
+        <img src="https://images.unsplash.com/photo-1534938665420-4193effeacc9" class="h-56 w-full object-cover" />
+        <div class="p-5">
+          <h3 class="text-2xl font-semibold mb-2">Bao de Pastor</h3>
+          <p class="text-neutral-600 dark:text-neutral-300">El sabor del pastor servido en un suave bao al estilo asiático.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ✅ Reservaciones -->
+  <section id="reservaciones" class="max-w-5xl mx-auto py-16 px-6 text-center">
+    <h2 class="text-4xl font-bold text-red-700 dark:text-red-400 mb-8">Reservaciones</h2>
+    <form class="grid gap-6 max-w-xl mx-auto bg-white dark:bg-neutral-800 p-8 rounded-2xl shadow-lg">
+      <input type="text" placeholder="Nombre completo" class="p-3 rounded-lg border dark:border-neutral-600 bg-neutral-100 dark:bg-neutral-700" />
+      <input type="email" placeholder="Correo electrónico" class="p-3 rounded-lg border dark:border-neutral-600 bg-neutral-100 dark:bg-neutral-700" />
+      <input type="date" class="p-3 rounded-lg border dark:border-neutral-600 bg-neutral-100 dark:bg-neutral-700" />
+      <input type="number" placeholder="Número de personas" class="p-3 rounded-lg border dark:border-neutral-600 bg-neutral-100 dark:bg-neutral-700" />
+      <textarea placeholder="Mensaje o indicaciones" class="p-3 rounded-lg border dark:border-neutral-600 bg-neutral-100 dark:bg-neutral-700"></textarea>
+      <button class="bg-red-700 hover:bg-red-800 text-white py-3 rounded-lg text-lg transition">Reservar</button>
+    </form>
+  </section>
+
+  <!-- ✅ Contacto -->
+  <section id="contacto" class="max-w-4xl mx-auto py-16 px-6 text-center">
+    <h2 class="text-4xl font-bold text-red-700 dark:text-red-400 mb-6">Contacto</h2>
+    <p class="text-lg mb-4">¿Tienes dudas o deseas hacer un pedido?</p>
+    <p class="text-xl font-semibold">📧 contacto@leinad.com</p>
+    <p class="text-xl font-semibold mt-2">📞 55 1234 5678</p>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer class="bg-neutral-900 text-white py-6 text-center">
+    <p>© 2025 Leinad — Cocina Fusión Asiático-Mexicana</p>
+  </footer>
+
+  <!-- ✅ Animaciones -->
+  <style>
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</body>
+</html>
